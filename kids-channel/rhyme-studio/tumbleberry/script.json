@@ -1,0 +1,12 @@
+{
+ "title": "Tumble Counts the Stars",
+ "voice": "af_heart", "speed": 0.85, "bpm": 84,
+ "lines": [
+  {"text": "One little star says hello to the moon,", "act": "hello"},
+  {"text": "Two little stars hum a twinkly tune,", "act": "hum"},
+  {"text": "Three little stars go spinning around,", "act": "spin"},
+  {"text": "Four little stars float down to the ground,", "act": "float"},
+  {"text": "Five little stars tuck Tumble in bed,", "act": "tuck"},
+  {"text": "Goodnight, goodnight, you sleepy head!", "act": "night"}
+ ]
+}
