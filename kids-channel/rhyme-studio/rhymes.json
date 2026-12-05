@@ -1,0 +1,308 @@
+[
+ {
+  "id": "stars",
+  "title": "Tumble Counts the Stars",
+  "setting": "night",
+  "object": "star",
+  "bpm": 84,
+  "key": 0,
+  "lines": [
+   [
+    "One little star says hello to the moon,",
+    "hello"
+   ],
+   [
+    "Two little stars hum a twinkly tune,",
+    "sway"
+   ],
+   [
+    "Three little stars go spinning around,",
+    "orbit"
+   ],
+   [
+    "Four little stars float down to the ground,",
+    "ground"
+   ],
+   [
+    "Five little stars tuck Tumble in bed,",
+    "tuck"
+   ],
+   [
+    "Goodnight, goodnight, you sleepy head!",
+    "night"
+   ]
+  ]
+ },
+ {
+  "id": "apples",
+  "title": "Five Red Apples",
+  "setting": "orchard",
+  "object": "apple",
+  "bpm": 88,
+  "key": 2,
+  "lines": [
+   [
+    "One red apple drops down from the tree,",
+    "fall"
+   ],
+   [
+    "Two red apples, one for you and me,",
+    "fall"
+   ],
+   [
+    "Three red apples roll across the hay,",
+    "ground"
+   ],
+   [
+    "Four red apples bounce and run away,",
+    "bounce"
+   ],
+   [
+    "Five red apples sitting in a row,",
+    "row"
+   ],
+   [
+    "Crunchy, munchy, ready, set, go!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "ducks",
+  "title": "Splishy Splashy Ducklings",
+  "setting": "pond",
+  "object": "duck",
+  "bpm": 86,
+  "key": 5,
+  "lines": [
+   [
+    "One baby duckling hops in with a splash,",
+    "swim"
+   ],
+   [
+    "Two baby ducklings paddle in a dash,",
+    "swim"
+   ],
+   [
+    "Three baby ducklings say quack, quack, quack,",
+    "swim"
+   ],
+   [
+    "Four baby ducklings swim there and back,",
+    "swim"
+   ],
+   [
+    "Five baby ducklings line up in a row,",
+    "row"
+   ],
+   [
+    "Follow the leader, off we go!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "balloons",
+  "title": "Rainbow Balloons",
+  "setting": "sunset",
+  "object": "balloon",
+  "bpm": 84,
+  "key": 7,
+  "lines": [
+   [
+    "A red balloon floats up so high,",
+    "rise"
+   ],
+   [
+    "An orange balloon waves to the sky,",
+    "rise"
+   ],
+   [
+    "A yellow balloon goes bobbing along,",
+    "sway"
+   ],
+   [
+    "A green balloon hums a happy song,",
+    "orbit"
+   ],
+   [
+    "A blue balloon joins in the fun,",
+    "arc"
+   ],
+   [
+    "Rainbow balloons for everyone!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "butterflies",
+  "title": "Flutter, Butterflies",
+  "setting": "garden",
+  "object": "butterfly",
+  "bpm": 86,
+  "key": 3,
+  "lines": [
+   [
+    "One butterfly lands on a flower,",
+    "pop"
+   ],
+   [
+    "Two butterflies dance for an hour,",
+    "flutter"
+   ],
+   [
+    "Three butterflies flutter round and round,",
+    "orbit"
+   ],
+   [
+    "Four butterflies tiptoe on the ground,",
+    "ground"
+   ],
+   [
+    "Five butterflies wave us goodbye,",
+    "arc"
+   ],
+   [
+    "Flap, flap, flap, up to the sky!",
+    "rise"
+   ]
+  ]
+ },
+ {
+  "id": "bees",
+  "title": "Busy Buzzy Bees",
+  "setting": "meadow",
+  "object": "bee",
+  "bpm": 88,
+  "key": 1,
+  "lines": [
+   [
+    "One busy bee goes buzz, buzz, buzz,",
+    "pop"
+   ],
+   [
+    "Two busy bees fly just because,",
+    "sway"
+   ],
+   [
+    "Three busy bees zip round the hive,",
+    "flutter"
+   ],
+   [
+    "Four busy bees dance and dive,",
+    "orbit"
+   ],
+   [
+    "Five busy bees share honey sweet,",
+    "arc"
+   ],
+   [
+    "Yum, yum, honey, what a treat!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "snow",
+  "title": "Little Snowflakes",
+  "setting": "snow",
+  "object": "snowflake",
+  "bpm": 82,
+  "key": 9,
+  "lines": [
+   [
+    "One little snowflake lands on my nose,",
+    "pop"
+   ],
+   [
+    "Two little snowflakes tickle my toes,",
+    "sway"
+   ],
+   [
+    "Three little snowflakes twirl and spin,",
+    "orbit"
+   ],
+   [
+    "Four little snowflakes, let's begin!",
+    "ground"
+   ],
+   [
+    "Five little snowflakes make a snowman tall,",
+    "snowman"
+   ],
+   [
+    "Brrr, brrr, the best snowman of all!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "fireflies",
+  "title": "Glowy Fireflies",
+  "setting": "summernight",
+  "object": "firefly",
+  "bpm": 84,
+  "key": 4,
+  "lines": [
+   [
+    "One little firefly blinks hello,",
+    "pop"
+   ],
+   [
+    "Two little fireflies glow, glow, glow,",
+    "sway"
+   ],
+   [
+    "Three little fireflies zip and zoom,",
+    "flutter"
+   ],
+   [
+    "Four little fireflies light up the gloom,",
+    "orbit"
+   ],
+   [
+    "Five little fireflies dance in a line,",
+    "row"
+   ],
+   [
+    "Blink and glimmer, the night is fine!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "rain",
+  "title": "Pitter Patter Raindrops",
+  "setting": "rain",
+  "object": "raindrop",
+  "bpm": 86,
+  "key": 10,
+  "lines": [
+   [
+    "One little raindrop goes pitter pat,",
+    "pop"
+   ],
+   [
+    "Two little raindrops land on my hat,",
+    "sway"
+   ],
+   [
+    "Three little raindrops make a puddle,",
+    "ground"
+   ],
+   [
+    "Four little raindrops, splishy muddle!",
+    "bounce"
+   ],
+   [
+    "Five little raindrops, now we're done,",
+    "arc"
+   ],
+   [
+    "Here comes the rainbow and the sun!",
+    "rainbow"
+   ]
+  ]
+ }
+]
