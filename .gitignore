@@ -1,0 +1,6 @@
+# secrets
+.env
+client_secret*.json
+# local data written by the skills
+youtube/
+__pycache__/
