@@ -304,5 +304,311 @@
     "rainbow"
    ]
   ]
+ },
+ {
+  "id": "garden-balloons",
+  "title": "Up, Up Balloons",
+  "setting": "garden",
+  "object": "balloon",
+  "bpm": 82,
+  "key": 9,
+  "lines": [
+   [
+    "A red balloon floats up so high,",
+    "rise"
+   ],
+   [
+    "An orange balloon waves to the sky,",
+    "sway"
+   ],
+   [
+    "A yellow balloon spins round like the sun,",
+    "orbit"
+   ],
+   [
+    "A green balloon joins in the fun,",
+    "flutter"
+   ],
+   [
+    "A blue balloon makes a rainbow line,",
+    "arc"
+   ],
+   [
+    "Up, up, balloons, you look so fine!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "meadow-apples",
+  "title": "Sharing Apples",
+  "setting": "meadow",
+  "object": "apple",
+  "bpm": 86,
+  "key": 5,
+  "lines": [
+   [
+    "One shiny apple, I share it with you,",
+    "hello"
+   ],
+   [
+    "Two shiny apples, a gift for two,",
+    "pop"
+   ],
+   [
+    "Three shiny apples roll round and round,",
+    "ground"
+   ],
+   [
+    "Four shiny apples hop up off the ground,",
+    "bounce"
+   ],
+   [
+    "Five shiny apples all in a row,",
+    "row"
+   ],
+   [
+    "Sharing is caring, now everyone knows!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "rain-ducks",
+  "title": "Ducks in the Rain",
+  "setting": "rain",
+  "object": "duck",
+  "bpm": 89,
+  "key": 4,
+  "lines": [
+   [
+    "One little duck splashes in a puddle,",
+    "hello"
+   ],
+   [
+    "Two little ducks share a big wet cuddle,",
+    "pop"
+   ],
+   [
+    "Three little ducks waddle round in a line,",
+    "ground"
+   ],
+   [
+    "Four little ducks hop, the rain is fine,",
+    "bounce"
+   ],
+   [
+    "Five little ducks say quack, hooray,",
+    "row"
+   ],
+   [
+    "Here comes a rainbow, a happy day!",
+    "rainbow"
+   ]
+  ]
+ },
+ {
+  "id": "orchard-bees",
+  "title": "Bees in the Apple Tree",
+  "setting": "orchard",
+  "object": "bee",
+  "bpm": 85,
+  "key": 1,
+  "lines": [
+   [
+    "One busy bee says hello to a flower,",
+    "hello"
+   ],
+   [
+    "Two busy bees buzz around for an hour,",
+    "flutter"
+   ],
+   [
+    "Three busy bees hum a sweet little song,",
+    "sway"
+   ],
+   [
+    "Four busy bees zoom up high and strong,",
+    "rise"
+   ],
+   [
+    "Five busy bees spin round the tree,",
+    "orbit"
+   ],
+   [
+    "Buzz, buzz, thank you, busy bee!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "pond-butterflies",
+  "title": "Butterflies by the Pond",
+  "setting": "pond",
+  "object": "butterfly",
+  "bpm": 87,
+  "key": 7,
+  "lines": [
+   [
+    "One butterfly flutters down to the pond,",
+    "pop"
+   ],
+   [
+    "Two butterflies wave like a magic wand,",
+    "hello"
+   ],
+   [
+    "Three butterflies sway in the breeze,",
+    "sway"
+   ],
+   [
+    "Four butterflies fly over the trees,",
+    "rise"
+   ],
+   [
+    "Five butterflies twirl round and round,",
+    "orbit"
+   ],
+   [
+    "Then softly, softly, they float to the ground.",
+    "ground"
+   ]
+  ]
+ },
+ {
+  "id": "garden-raindrops",
+  "title": "Raindrops for the Flowers",
+  "setting": "garden",
+  "object": "raindrop",
+  "bpm": 83,
+  "key": 8,
+  "lines": [
+   [
+    "One little raindrop falls on a rose,",
+    "fall"
+   ],
+   [
+    "Two little raindrops drip on my nose,",
+    "fall"
+   ],
+   [
+    "Three little raindrops bounce, bounce, plop,",
+    "bounce"
+   ],
+   [
+    "Four little raindrops sway, then stop,",
+    "sway"
+   ],
+   [
+    "Five little raindrops shine in a ring,",
+    "orbit"
+   ],
+   [
+    "Now all the flowers in the garden sing!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "snow-stars",
+  "title": "Snowy Stars",
+  "setting": "snow",
+  "object": "star",
+  "bpm": 84,
+  "key": 10,
+  "lines": [
+   [
+    "One little star falls down on the snow,",
+    "fall"
+   ],
+   [
+    "Two little stars shine bright, hello!",
+    "hello"
+   ],
+   [
+    "Three little stars go spinning around,",
+    "orbit"
+   ],
+   [
+    "Four little stars sway without a sound,",
+    "sway"
+   ],
+   [
+    "Five little stars help build a snowman,",
+    "snowman"
+   ],
+   [
+    "Hooray, snowman! Clap if you can!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "sunset-fireflies",
+  "title": "Fireflies at Sunset",
+  "setting": "sunset",
+  "object": "firefly",
+  "bpm": 80,
+  "key": 3,
+  "lines": [
+   [
+    "One little firefly blinks hello,",
+    "hello"
+   ],
+   [
+    "Two little fireflies glow soft and slow,",
+    "sway"
+   ],
+   [
+    "Three little fireflies fly up so high,",
+    "rise"
+   ],
+   [
+    "Four little fireflies flutter in the sky,",
+    "flutter"
+   ],
+   [
+    "Five little fireflies twirl in a ring,",
+    "orbit"
+   ],
+   [
+    "Glow, glow, glow, and Tumble will sing!",
+    "party"
+   ]
+  ]
+ },
+ {
+  "id": "night-snowflakes",
+  "title": "Snowflake Lullaby",
+  "setting": "night",
+  "object": "snowflake",
+  "bpm": 80,
+  "key": 6,
+  "lines": [
+   [
+    "One little snowflake floats down so slow,",
+    "hello"
+   ],
+   [
+    "Two little snowflakes sparkle and glow,",
+    "sway"
+   ],
+   [
+    "Three little snowflakes twirl round and round,",
+    "orbit"
+   ],
+   [
+    "Four little snowflakes land without a sound,",
+    "ground"
+   ],
+   [
+    "Five little snowflakes tuck Tumble in tight,",
+    "tuck"
+   ],
+   [
+    "Sleep, little Tumble, goodnight, goodnight!",
+    "night"
+   ]
+  ]
  }
 ]
