@@ -304,5 +304,39 @@
     "rainbow"
    ]
   ]
+ },
+ {
+  "id": "sharing-apples",
+  "title": "Share an Apple",
+  "setting": "garden",
+  "object": "apple",
+  "bpm": 89,
+  "key": 6,
+  "lines": [
+   [
+    "One red apple, I will share with you,",
+    "hello"
+   ],
+   [
+    "Two red apples for your best friends too!",
+    "bounce"
+   ],
+   [
+    "Three red apples falling from the tree,",
+    "fall"
+   ],
+   [
+    "Four red apples, one for you and me,",
+    "sway"
+   ],
+   [
+    "Five red apples sitting in a row,",
+    "row"
+   ],
+   [
+    "When we share, our happy hearts all glow!",
+    "party"
+   ]
+  ]
  }
 ]
