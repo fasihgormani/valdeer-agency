@@ -338,5 +338,39 @@
     "party"
    ]
   ]
+ },
+ {
+  "id": "sleepy-bees",
+  "title": "Sleepy Bees Fly Home",
+  "setting": "sunset",
+  "object": "bee",
+  "bpm": 81,
+  "key": 11,
+  "lines": [
+   [
+    "One little bee flies home from a flower,",
+    "hello"
+   ],
+   [
+    "Two little bees hum in the golden hour,",
+    "sway"
+   ],
+   [
+    "Three little bees wave bye to the sun,",
+    "flutter"
+   ],
+   [
+    "Four little bees say our work is done,",
+    "arc"
+   ],
+   [
+    "Five little bees in a cosy heap,",
+    "row"
+   ],
+   [
+    "Goodnight, busy bees, it's time to sleep!",
+    "sway"
+   ]
+  ]
  }
 ]
