@@ -372,5 +372,39 @@
     "sway"
    ]
   ]
+ },
+ {
+  "id": "rainy-ducks",
+  "title": "Rainy Day Ducklings",
+  "setting": "rain",
+  "object": "duck",
+  "bpm": 85,
+  "key": 8,
+  "lines": [
+   [
+    "One little duck says quack in the rain,",
+    "pop"
+   ],
+   [
+    "Two little ducks go splashing down the lane,",
+    "swim"
+   ],
+   [
+    "Three little ducks find a puddle to share,",
+    "row"
+   ],
+   [
+    "Four little ducks fluff feathers with care,",
+    "bounce"
+   ],
+   [
+    "Five little ducks look up at the sky,",
+    "arc"
+   ],
+   [
+    "Hello, rainbow! Let's all wave hi!",
+    "rainbow"
+   ]
+  ]
  }
 ]
