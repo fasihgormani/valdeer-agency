@@ -406,5 +406,39 @@
     "rainbow"
    ]
   ]
+ },
+ {
+  "id": "meadow-balloons",
+  "title": "Balloons for My Friends",
+  "setting": "meadow",
+  "object": "balloon",
+  "bpm": 83,
+  "key": 3,
+  "lines": [
+   [
+    "One red balloon for my friend the bunny,",
+    "pop"
+   ],
+   [
+    "Two orange balloons for the bees so funny,",
+    "bounce"
+   ],
+   [
+    "Three yellow balloons float over the hill,",
+    "rise"
+   ],
+   [
+    "Four green balloons dance soft and still,",
+    "sway"
+   ],
+   [
+    "Five blue balloons, one for you and me,",
+    "orbit"
+   ],
+   [
+    "Sharing makes us happy, hooray, whee!",
+    "party"
+   ]
+  ]
  }
 ]
