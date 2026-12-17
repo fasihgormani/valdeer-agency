@@ -440,5 +440,39 @@
     "party"
    ]
   ]
+ },
+ {
+  "id": "rainy-butterflies",
+  "title": "Butterflies After the Rain",
+  "setting": "rain",
+  "object": "butterfly",
+  "bpm": 87,
+  "key": 7,
+  "lines": [
+   [
+    "One little butterfly waits for the rain,",
+    "hello"
+   ],
+   [
+    "Two little butterflies by the window pane,",
+    "flutter"
+   ],
+   [
+    "Three little butterflies hide in a flower,",
+    "sway"
+   ],
+   [
+    "Four little butterflies wait out the shower,",
+    "row"
+   ],
+   [
+    "Five little butterflies flutter up high,",
+    "arc"
+   ],
+   [
+    "The rain is done, a rainbow in the sky!",
+    "rainbow"
+   ]
+  ]
  }
 ]
