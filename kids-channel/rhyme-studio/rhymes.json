@@ -474,5 +474,39 @@
     "rainbow"
    ]
   ]
+ },
+ {
+  "id": "snowy-stars",
+  "title": "Wishing Stars in the Snow",
+  "setting": "snow",
+  "object": "star",
+  "bpm": 90,
+  "key": 2,
+  "lines": [
+   [
+    "One little star peeks over the hill,",
+    "hello"
+   ],
+   [
+    "Two little stars shine bright and still,",
+    "sway"
+   ],
+   [
+    "Three little stars sparkle on the trees,",
+    "fall"
+   ],
+   [
+    "Four little stars twinkle in the breeze,",
+    "orbit"
+   ],
+   [
+    "Five little stars make a wish for you,",
+    "arc"
+   ],
+   [
+    "Snowy night hugs and sweet dreams too!",
+    "party"
+   ]
+  ]
  }
 ]
