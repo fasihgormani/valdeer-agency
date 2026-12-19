@@ -508,5 +508,39 @@
     "party"
    ]
   ]
+ },
+ {
+  "id": "garden-fireflies",
+  "title": "Fireflies Help a Friend",
+  "setting": "garden",
+  "object": "firefly",
+  "bpm": 82,
+  "key": 5,
+  "lines": [
+   [
+    "One little firefly lights the garden gate,",
+    "pop"
+   ],
+   [
+    "Two little fireflies help a snail who's late,",
+    "hello"
+   ],
+   [
+    "Three little fireflies twinkle on a rose,",
+    "sway"
+   ],
+   [
+    "Four little fireflies tickle bunny's nose,",
+    "bounce"
+   ],
+   [
+    "Five little fireflies dance and swirl around,",
+    "orbit"
+   ],
+   [
+    "Goodnight, garden friends, sleep safe and sound!",
+    "ground"
+   ]
+  ]
  }
 ]
