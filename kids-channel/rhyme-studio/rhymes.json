@@ -542,5 +542,39 @@
     "ground"
    ]
   ]
+ },
+ {
+  "id": "garden-raindrops",
+  "title": "Raindrops for the Flowers",
+  "setting": "garden",
+  "object": "raindrop",
+  "bpm": 84,
+  "key": 4,
+  "lines": [
+   [
+    "One little raindrop gives the rose a drink,",
+    "pop"
+   ],
+   [
+    "Two little raindrops find a tulip pink,",
+    "sway"
+   ],
+   [
+    "Three little raindrops tickle daisy's toes,",
+    "bounce"
+   ],
+   [
+    "Four little raindrops, look, the sunflower grows!",
+    "rise"
+   ],
+   [
+    "Five little raindrops, thank you, clouds above,",
+    "arc"
+   ],
+   [
+    "Our garden blooms with sunshine and with love!",
+    "party"
+   ]
+  ]
  }
 ]
