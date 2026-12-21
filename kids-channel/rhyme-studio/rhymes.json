@@ -576,5 +576,39 @@
     "party"
    ]
   ]
+ },
+ {
+  "id": "orchard-butterflies",
+  "title": "Butterflies in the Orchard",
+  "setting": "orchard",
+  "object": "butterfly",
+  "bpm": 86,
+  "key": 9,
+  "lines": [
+   [
+    "One little butterfly lands on an apple tree,",
+    "hello"
+   ],
+   [
+    "Two little butterflies, as happy as can be,",
+    "flutter"
+   ],
+   [
+    "Three little butterflies dance in the breeze,",
+    "sway"
+   ],
+   [
+    "Four little butterflies play between the trees,",
+    "orbit"
+   ],
+   [
+    "Five little butterflies wave to me and you,",
+    "arc"
+   ],
+   [
+    "Hello, good morning, how do you do?",
+    "party"
+   ]
+  ]
  }
 ]
